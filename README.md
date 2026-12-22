@@ -55,6 +55,14 @@ cpyref paste c4f8a0c7b19e --output snippet.rs
 
 ## 安装
 
+### Arch Linux / AUR
+
+Arch Linux 用户可从 AUR 安装 [cpyref](https://aur.archlinux.org/packages/cpyref)：
+
+```sh
+yay -S cpyref
+```
+
 ### crates.io
 
 ```bash
